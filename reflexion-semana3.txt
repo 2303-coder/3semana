@@ -1,0 +1,4 @@
+¿Por qué es importante que los proyectos de software mantengan un registro de cambios usando herramientas de Git? 
+Es importante mantener un registro de nuestros proyectos en Git porque esto nos va a garantizar que si por algún motivo 
+se nos daña el computador o se nos borra la información o proyectos vamos a tener todos estos archivos guardados en otro lugar,
+en este caso vamos a tener nuestros datos almacenados en nuestra cuenta de GitHub. 
